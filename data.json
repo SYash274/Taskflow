@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Yash",
+      "email": "singhyash02007@gmail.com",
+      "password": "$2a$10$bqPlkTbiY4sHWyetKO3U.e.ZBdukMDmjQ1jx2MjBmXIJKlp4yUjR6",
+      "role": "member",
+      "created_at": "2026-05-02T08:14:12.820Z",
+      "reset_token": "2e4855cdf5e769d60aa463291b3d5466805ad312462b0784ae580fcdc3ae139f",
+      "reset_token_expiry": 1777891960806
+    },
+    {
+      "id": 2,
+      "name": "yash",
+      "email": "badbo0209@gmail.com",
+      "password": "$2a$10$ybMKstwdMuK.aK6SGyh3Bu3bnJKGniOMHj8kLtepqCrAkcEdhH6Hu",
+      "role": "member",
+      "created_at": "2026-05-04T10:19:51.752Z",
+      "reset_token": "615a1309350ebab303d8d83beb9750faeff32dd77b0669cbd9a320ed676aea22",
+      "reset_token_expiry": 1777893632672
+    },
+    {
+      "id": 3,
+      "name": "yash",
+      "email": "badbo020905@gmail.com",
+      "password": "$2a$10$qhBZ4lzBrqtn8oByeCqUYuHb.JXC1c0H/I9leK7KQ44BaMgvoXkK6",
+      "role": "member",
+      "created_at": "2026-05-04T10:21:24.704Z",
+      "reset_token": "243a5972a5351dd1345950606b93685a75385a0c1cf3f235c57b6910b413990f",
+      "reset_token_expiry": 1777893701870
+    }
+  ],
+  "projects": [],
+  "members": [],
+  "tasks": [],
+  "seq": {
+    "u": 3,
+    "p": 0,
+    "m": 0,
+    "t": 0
+  }
+}
